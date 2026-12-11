@@ -190,6 +190,17 @@ export const blogs: Blog[] = [
 export const experience: Experience[] = [
   {
     company: "Commenda",
+    role: "GTM Engineer",
+    focus: [
+      "Building tools that automate work for the growth team",
+      "Part of the growth department",
+    ],
+    timeframe: "2026 – Present",
+    image: "/images/commenda.jpeg",
+    link: "https://www.commenda.io/",
+  },
+  {
+    company: "Commenda",
     role: "Platform Engineer",
     focus: [
       "Owned observability for microservices using Betterstack",
